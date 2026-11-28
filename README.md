@@ -1,4 +1,4 @@
-# NaxvTool
+
 ------CREDITS------
 THIS TOOL WAS MADE BY FORGE AND KARASON 
 https://discord.gg/YwuCtbQ2NA
